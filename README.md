@@ -5,6 +5,8 @@
 [![BOM: $5.78 @ 100 pcs](https://img.shields.io/badge/Unit%20BOM-%245.78%20%40%20100pcs-orange.svg)](#5-integrated-10-w-diplexer--production-bill-of-materials-bom)
 [![Simulation: Zero-PEC Lossy FR-4](https://img.shields.io/badge/EM%20Sim-Zero--PEC%20Lossy%20FR--4-red.svg)](#2-full-wave-electromagnetic-verification-cst-studio-suite-2025)
 
+![FREKDAL Serrated-Yagi-Uda Field Prototype](docs/images/FREKDAL_Field_Photo.jpg)
+
 **FREKDAL (`Serrated-Yagi-Uda`)** is an open-hardware, handheld, dual-band **146 MHz (2 m) / 435 MHz (70 cm)** amateur radio & LEO satellite Yagi-Uda antenna engineered from first principles to deliver **commercial-beating RF performance at ~40× lower cost** (**\$5.78** unit BOM at 100 pcs vs. \$180–\$230 commercial handheld satellite Yagis + external diplexers).
 
 Instead of conventional machined aluminum rods, external \$50 diplexer boxes, and fragile narrowband gamma matches, **FREKDAL** introduces a **serrated / corrugated slow-wave (periodic comb-loaded) 146 MHz copper geometry** etched directly onto standard **1.6 mm FR-4 PCB**, paired with a **90° orthogonal slot-and-tab Cross-PCB 435 MHz OWA array**, **printed Hairpin (Beta) impedance matches**, an **integrated 10 W+ 4-component Butterworth diplexer** feeding a **single 50 Ω SMA connector**, and a **torque-balanced, 220×220 mm 3D-printable IP65 weatherproof hub & CG pistol grip**.
