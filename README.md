@@ -13,6 +13,21 @@ Instead of conventional machined aluminum rods, external \$50 diplexer boxes, an
 
 ---
 
+## Where It Can Be Used (Real-World Applications)
+
+- **LEO Amateur Radio Satellite Communications:** Purpose-built for handheld tracking of FM/linear LEO satellites (ISS Cross-Band Repeater, SO-50, AO-91, TEVEL, LilacSat). The 90° orthogonal 146/435 MHz Cross-PCB polarization naturally mitigates Faraday rotation and spin fading while delivering **−77.9 dB / −74.4 dB** band-to-band isolation.
+- **SOTA / POTA & Backcountry Portable Operations:** Disassembles into a **35 cm** flat pack that slips effortlessly into any daypack and weighs only **~415 g** complete — ideal for mountain summits, hiking, and ultralight field kits.
+- **Emergency & Disaster Communications (EMCOMM / Search & Rescue):** High directional gain (**8.33 dBi** at 146 MHz, **6.34 dBi** at 435 MHz) extends handheld transceiver (HT) range by several times when repeaters are down, while the IP65 diplexer hub, drain holes, and conformal-coated FR-4 wings keep operating in rain, mud, and gusty winds.
+- **Amateur Radio Direction Finding (ARDF / Foxhunting) & Weak-Signal Simplex:** Clean directional pattern and wide impedance bandwidth (**5.5 MHz** on 2 m, **18.0 MHz** on 70 cm) make it equally effective for transmitter hunting, long-distance simplex links, and RF education/prototyping.
+
+## Ergonomics, Comfort & Field Usability
+
+- **Zero-Fatigue Torque-Balanced Grip (`~0.1 N·m` Wrist Torque):** Conventional 1-meter handheld Yagis are severely nose-heavy, causing rapid wrist fatigue when aiming at 60°–90° elevation during a 12-minute satellite pass. FREKDAL places its ergonomic 3D-printed pistol grip right at the antenna's **Center of Gravity (`x = 305–355 mm`)**, with **35 mm / 58 mm** clearance from adjacent vertical elements so your hand never detunes the RF field.
+- **Single-Cable, Zero-Clutter Operation:** No bulky \$50 external diplexer box dangling from your belt and no tangled dual-coax jumpers — the 10 W+ Butterworth diplexer is built straight into the boom behind a single 50 Ω SMA port with integrated zip-tie strain relief.
+- **Compact & Wind-Ready:** The serrated slow-wave 146 MHz elements cut horizontal wingspan by **~23%** (`74.2 cm` driven element vs. `96.5 cm` standard), reducing snagging on brush/trees and lowering wind-sail load, while triangular root gussets and Ø4 mm fiberglass spar sockets stiffen the wings against 50+ km/h gusts.
+
+---
+
 ## Table of Contents
 1. [Key Innovations & First-Principles Physics](#1-key-innovations--first-principles-physics)
 2. [Full-Wave Electromagnetic Verification (CST Studio Suite 2025)](#2-full-wave-electromagnetic-verification-cst-studio-suite-2025)
