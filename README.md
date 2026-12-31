@@ -70,6 +70,8 @@ All simulations were performed in **CST Studio Suite 2025** (Time-Domain HF Solv
 - **Conductor:** `Copper_annealed` ($\sigma = 5.8\times 10^7\text{ S/m}$, thickness `0.035 mm` / 1 oz)
 - **Source File:** [`cst/FREKDAL_CrossYagi_146_435.cst`](cst/FREKDAL_CrossYagi_146_435.cst)
 
+![FREKDAL Full-Wave CST S11 and S22 Return Loss](docs/images/FREKDAL_S_Parameters.png)
+
 | Metric (IEEE Std 145-2013) | Port 1 — 146 MHz Band (Serrated Slow-Wave) | Port 2 — 435 MHz Band (90° Orthogonal OWA) |
 | :--- | :---: | :---: |
 | **Best Return Loss ($S_{11} / S_{22}$)** | **−20.31 dB** (VSWR = 1.21) @ 145.20 MHz | **−26.37 dB** (VSWR = 1.10) @ 440.04 MHz |
